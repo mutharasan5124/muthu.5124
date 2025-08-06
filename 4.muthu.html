@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POCO X7 Pro 3D Ad</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px 20px;
+        }
+
+        h1 {
+            color: #ff3f3f;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .gallery-container {
+            perspective: 1000px;
+            width: 300px;
+            height: 600px;
+        }
+
+        .carousel {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            animation: rotate 20s infinite linear;
+        }
+
+        .carousel img {
+            position: absolute;
+            width: 250px;
+            height: 500px;
+            left: 50%;
+            top: 50%;
+            transform-origin: center center;
+            transform-style: preserve-3d;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            transition: transform 0.5s;
+        }
+
+        /* Place 4 images around Y-axis */
+        .carousel img:nth-child(1) { transform: rotateY(0deg) translateZ(400px); }
+        .carousel img:nth-child(2) { transform: rotateY(90deg) translateZ(400px); }
+        .carousel img:nth-child(3) { transform: rotateY(180deg) translateZ(400px); }
+        .carousel img:nth-child(4) { transform: rotateY(270deg) translateZ(400px); }
+
+        @keyframes rotate {
+            from { transform: rotateY(0deg); }
+            to { transform: rotateY(360deg); }
+        }
+
+        .specs {
+            text-align: center;
+            margin-top: 30px;
+            max-width: 600px;
+        }
+
+        .specs ul {
+            list-style-type: square;
+            padding-left: 20px;
+            text-align: left;
+        }
+
+        .buy-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background-color: #ff3f3f;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            transition: background 0.3s;
+        }
+
+        .buy-button:hover {
+            background-color: #ff1a1a;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>POCO X7 Pro</h1>
+
+    <div class="gallery-container">
+        <div class="carousel">
+            <img src="42afc75f77d7114003c8ff1c5206c612.png" alt="POCO X7 Pro Front">
+            <img src="poco 2.jpg" alt="POCO X7 Pro Back">
+            <img src="poco 3.jpg" alt="POCO X7 Pro Side">
+            <img src="Gg2pIynaMAIclZY.jpg" alt="POCO X7 Pro Angle">
+        </div>
+    </div>
+
+    <div class="specs">
+        <h2>Key Specifications</h2>
+        <ul>
+            <li><strong>Processor:</strong> MediaTek Dimensity 920</li>
+            <li><strong>Display:</strong> 6.67” AMOLED, 120Hz Refresh Rate</li>
+            <li><strong>Storage & RAM:</strong> 128GB / 256GB Storage, 6GB / 8GB RAM</li>
+            <li><strong>Camera:</strong> 108MP + 8MP + 2MP Triple Camera</li>
+            <li><strong>Battery:</strong> 4500mAh with 67W Fast Charging</li>
+        </ul>
+
+        <a href="https://www.mi.com/global/poco-x7-pro" target="_blank" class="buy-button">Buy Now</a>
+    </div>
+
+</body>
+</html>
